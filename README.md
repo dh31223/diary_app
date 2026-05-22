@@ -9,6 +9,8 @@
 
 ## 安装
 ```bash
+git clone https://github.com/dh31223/diary_app.git
+
 python -m venv .venv
 
 .venv\Scripts\activate
