@@ -63,6 +63,7 @@ class DiaryWindow(QMainWindow):
         self.read_btn.clicked.connect(self.on_read_clicked)
         self.search_btn.clicked.connect(self.on_search_clicked)
         self.delete_btn.clicked.connect(self.on_delete_clicked)
+        self.clear_btn.clicked.connect(self.on_clear_clicked)
 
     def on_write_clicked(self):
         """响应写日记按钮"""
@@ -97,6 +98,9 @@ class DiaryWindow(QMainWindow):
             QMessageBox.warning(self, "提示", "请输入搜索关键词")
             return
         self.display_area.append(f"搜索 '{keyword}' 的结果：{search_diary(keyword)}")
+
+    def on_clear_clicked(self):
+        self.display_area.clear()
     
 
 
