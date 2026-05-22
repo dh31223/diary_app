@@ -22,6 +22,14 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
+## 启动
+
+```bash
+python frontend\main_window.py
+```
+
+没有快捷方式，只能靠终端启动
+
 
 
 
